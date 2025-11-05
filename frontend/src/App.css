@@ -1,0 +1,112 @@
+/* src/App.css */
+:root{
+  --bg-1: #1e293b;
+  --bg-2: #0f172a;
+  --card-bg: rgba(255,255,255,0.06);
+  --muted: #94a3b8;
+}
+
+*{box-sizing:border-box}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 0%, var(--bg-1), var(--bg-2) 80%);
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #e6eef8;
+}
+
+/* Card */
+.card {
+  width: 480px;
+  max-width: 92%;
+  padding: 28px;
+  border-radius: 14px;
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 40px rgba(2,6,23,0.7);
+}
+
+/* Title */
+.title {
+  font-size: 1.35rem;
+  margin: 4px 0 16px;
+  text-align: left;
+}
+
+/* Input row */
+.input-row { display:flex; gap:12px; align-items:center; margin-bottom: 12px; }
+.input-wrap{
+  position: relative;
+  width: 100%;
+}
+.password-input{
+  width:100%;
+  padding: 12px 44px 12px 14px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.06);
+  color: inherit;
+  outline: none;
+  font-size: 1rem;
+  transition: box-shadow .2s ease, transform .08s ease;
+}
+.password-input:focus{ box-shadow: 0 0 12px rgba(59,130,246,0.18); transform: translateY(-1px); }
+
+/* Eye icon button */
+.icon-btn{
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 34px;
+  width: 34px;
+  display: inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+.icon-btn:hover{ background: rgba(255,255,255,0.02); color: #fff; }
+
+/* Meter */
+.result { margin-top: 12px; }
+.meter{ height: 12px; width:100%; background: rgba(255,255,255,0.08); border-radius: 999px; overflow:hidden; margin-bottom: 10px; }
+.meter-bar{ height:100%; width:0%; border-radius:999px; }
+
+/* labels */
+.label-row{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.strength-label{ font-weight:700; margin:0; }
+.crack-time{ font-size:0.85rem; color:var(--muted); margin:0; }
+
+/* warning & suggestions */
+.warning{ color:#fca5a5; margin-top:8px; font-weight:500; }
+.suggestions{ margin-top:6px; color:var(--muted) }
+
+/* Checklist */
+.checklist{ margin-top: 14px; display:flex; flex-direction:column; gap:8px; }
+.check-item{
+  display:flex; align-items:center; gap:10px;
+  background: rgba(255,255,255,0.02);
+  padding: 8px 10px; border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.02);
+}
+.check-item.no{ opacity: 0.85; }
+.check-item.ok{ background: rgba(34,197,94,0.06); border-color: rgba(34,197,94,0.12); }
+.dot{
+  width:12px; height:12px; border-radius:999px; background:#475569; display:inline-block;
+}
+.check-label{ flex:1; color:#cbd5e1; font-size:0.95rem; }
+.tick{ margin-left:8px; font-size:0.95rem; }
+
+/* responsive */
+@media (max-width:520px){
+  .card{ padding:18px; }
+  .title{ font-size:1.1rem; }
+}

@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# env
+.env
+*.env
+
+# frontend build
+/frontend/build/
+/frontend/.env
+
+# misc
+.DS_Store
+.vscode/
+dist/
+coverage/
+.idea/
+
+# logs
+logs
+*.log
+
+# Mac/Linux swap
+*~
